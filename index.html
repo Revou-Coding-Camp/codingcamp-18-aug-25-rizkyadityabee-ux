@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List Kreatif</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="todo-container">
+    <h1>Todo List</h1>
+
+    <div class="form-group">
+      <input type="text" id="taskInput" placeholder="Tulis tugas...">
+      <input type="date" id="dateInput">
+      <button class="b1" id="addBtn">➕</button>
+    </div>
+
+    <div class="filter-group">
+      <select id="filterSelect">
+        <option value="all">Semua</option>
+        <option value="done">Selesai</option>
+        <option value="pending">Belum</option>
+      </select>
+      <button id="deleteAllBtn">🗑️ Hapus Semua</button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
